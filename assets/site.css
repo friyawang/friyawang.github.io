@@ -85,7 +85,8 @@ main { min-width:0; }
 .section-title { margin:0 0 14px; padding-bottom:8px; border-bottom:1px solid var(--rule); font-size:21px; }
 .section p:last-child { margin-bottom:0; }
 :root[lang="zh-CN"] .section p { text-align:justify; }
-.points { margin:6px 0 0; padding-left:1.5em; }
+.points { margin:6px 0 12px; padding-left:1.5em; }
+.section > .points:last-child { margin-bottom:0; }
 .points li { margin:0 0 4px; padding-left:.2em; }
 .notice { color:var(--link); font-weight:700; }
 
