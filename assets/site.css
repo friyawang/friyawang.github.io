@@ -89,14 +89,6 @@ main { min-width:0; }
 .points li { margin:0 0 4px; padding-left:.2em; }
 .points ~ p { margin-top:10px; }
 
-@media (min-width:1181px) {
-  .columns { display:grid; grid-template-columns:2fr 3fr; grid-template-areas:"experience teaching" "service competitions"; column-gap:40px; align-items:start; }
-  #experience { grid-area:experience; }
-  #teaching { grid-area:teaching; }
-  #competitions { grid-area:competitions; }
-  #service { grid-area:service; }
-}
-
 .list { margin:0; padding-left:1.15em; font-size:15px; line-height:25px; }
 :root[lang="zh-CN"] .list { line-height:27px; }
 .list li { margin:0 0 6px; }
@@ -104,7 +96,9 @@ main { min-width:0; }
 .list.plain { padding-left:0; list-style:none; }
 .row { display:flow-root; }
 .row > .side { float:right; margin-left:16px; color:var(--muted); font-size:14px; font-variant-numeric:tabular-nums; white-space:nowrap; }
-.logo { width:18px; height:18px; margin-right:8px; object-fit:contain; vertical-align:-3px; }
+.entry { position:relative; padding-left:26px; }
+.entry > .logo { position:absolute; left:0; top:4px; width:18px; height:18px; object-fit:contain; }
+.nw { white-space:nowrap; }
 
 .site-footer { max-width:1180px; margin:16px auto 0; padding:20px 24px 36px; color:var(--muted); font-size:13px; text-align:center; }
 .site-footer p { margin:0; }
